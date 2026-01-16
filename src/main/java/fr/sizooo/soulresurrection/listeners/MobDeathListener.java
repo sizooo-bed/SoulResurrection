@@ -20,20 +20,16 @@ public class MobDeathListener implements Listener {
     
     @EventHandler
     public void onEntityDeath(EntityDeathEvent event) {
-        // Pour commencer, seulement les cochons
         if (event.getEntityType() != EntityType.PIG) {
             return;
         }
         
         Location deathLocation = event.getEntity().getLocation();
-        
-        // Créer l'âme
+
         ItemStack soul = SoulItem.createSoul("Cochon");
-        
-        // Faire apparaître l'âme à l'endroit de la mort
+
         deathLocation.getWorld().dropItemNaturally(deathLocation, soul);
-        
-        // Feedback au joueur
+
         Player killer = event.getEntity().getKiller();
         if (killer != null) {
             killer.sendMessage("§e✨ Une âme s'échappe du cochon...");

@@ -25,11 +25,9 @@ public class SoulItem {
             "§7L'âme flottante d'une créature",
             "§8Clic droit pour ressusciter"
         ));
-        
-        // CustomModelData pour un modèle unique
+
         meta.setCustomModelData(1000);
-        
-        // Donnée persistante
+
         if (SOUL_KEY != null) {
             meta.getPersistentDataContainer().set(
                 SOUL_KEY, 

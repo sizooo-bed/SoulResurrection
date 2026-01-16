@@ -1,0 +1,6 @@
+name: SoulResurrection
+version: '1.0.0'
+main: fr.sizooo.soulresurrection.Main
+api-version: '1.21'
+description: Système de résurrection d'âmes
+author: Sizooo

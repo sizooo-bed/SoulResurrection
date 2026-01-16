@@ -10,11 +10,9 @@ public class Main extends JavaPlugin {
     @Override
     public void onEnable() {
         getLogger().info("§a✅ SoulResurrection activé !");
-        
-        // Initialiser les items
+
         SoulItem.initialize(this);
-        
-        // Enregistrer les listeners
+
         getServer().getPluginManager().registerEvents(new MobDeathListener(this), this);
         getServer().getPluginManager().registerEvents(new SoulClickListener(this), this);
         
